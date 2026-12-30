@@ -8,7 +8,7 @@ Building AI-powered automation, backend services and production mobile applicati
 
 ## About Me
 
-I build AI-powered lead enrichment pipelines, GTM automation,
+I have build AI-powered lead enrichment pipelines, GTM automation,
 HubSpot CRM workflows, websites and backend services.
 
 With overall Five years of experience shipping iOS and Flutter
@@ -34,7 +34,7 @@ data quality and streamline business operations.
 | B2B Lead Generation Engine | Automated company discovery, decision-maker identification and lead enrichment |
 | HubSpot Lead Routing | CRM automation, segmentation, lead assignment and meeting scheduling |
 | AI Enrichment Workflows | Intelligent company research, structured data extraction and validation |
-| Resume Coach AI | AI-powered resume analysis, voice interviews and personalised feedback |
+| Resume Coach AI | AI-powered app for resume analysis, voice interviews and personalised feedback |
 | Just Fruits | Flutter-based fruit ordering application with backend integration |
 | Annotation Analytics | Image annotation tools with optimized rendering performance |
 | FinVolo | Personal finance management, transaction tracking and spending insights |
