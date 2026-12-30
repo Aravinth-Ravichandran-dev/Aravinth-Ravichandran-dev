@@ -11,7 +11,7 @@ Building AI-powered automation, backend services and production mobile applicati
 I build AI-powered lead enrichment pipelines, GTM automation,
 HubSpot CRM workflows, websites and backend services.
 
-With three years of experience shipping iOS and Flutter
+With Overall Five years of experience shipping iOS and Flutter
 applications, I bring a software engineering foundation to
 building automation systems that reduce manual work, improve
 data quality and streamline business operations.
