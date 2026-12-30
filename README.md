@@ -1,58 +1,72 @@
 # Aravinth Ravichandran
 
-**Software Developer | AI Automation Engineer**
+### Software Developer | AI Automation Engineer
+
+Building AI-powered automation, backend services and production mobile applications.
 
 [Portfolio](https://aravinth-dev.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/aravinth-ravichandran-dev/)
 
 ## About Me
 
-I build AI-powered lead enrichment pipelines, CRM automation, HubSpot websites and backend services.
+I build AI-powered lead enrichment pipelines, GTM automation,
+HubSpot CRM workflows, websites and backend services.
 
-With three years of experience shipping iOS and Flutter applications, I combine software engineering and intelligent automation to reduce manual work and solve real business problems.
-
-Based in Chennai, India.
+With three years of experience shipping iOS and Flutter
+applications, I bring a software engineering foundation to
+building automation systems that reduce manual work, improve
+data quality and streamline business operations.
 
 ## Technical Expertise
 
-| Domain | Technologies |
+| Domain | Technologies & Capabilities |
 | --- | --- |
-| GTM & CRM | Apify, Clay, n8n, HubSpot |
-| AI & Automation | OpenAI API, Claude, AI workflows, Prompt Engineering |
-| Mobile Development | Swift, SwiftUI, UIKit, Flutter, Dart |
+| GTM & CRM | Apify, Clay, n8n, HubSpot, Lead Enrichment, CRM Automation |
+| AI & Automation | OpenAI API, Claude, LLM Integration, Prompt Engineering, AI Workflows |
+| Mobile Engineering | Swift, SwiftUI, UIKit, Flutter, Dart, MVVM, Clean Architecture |
 | Backend & Data | Node.js, REST APIs, PostgreSQL, Firebase |
 | Web & CMS | HubSpot CMS, JavaScript, HTML, CSS |
-| Engineering Tools | Git, GitHub, Xcode, VS Code, Postman, Fastlane |
+| Engineering Tools | Git, GitHub, Bitbucket, Xcode, VS Code, Postman, Fastlane, TestFlight |
 
 ## Selected Projects
 
-| Project | Focus |
+| Project | Purpose |
 | --- | --- |
-| B2B Lead Generation Engine | Company research, decision-maker discovery and CRM integration |
-| HubSpot Lead Routing | Lead assignment, segmentation and meeting automation |
-| AI Enrichment Workflows | AI-powered company research and data enrichment |
-| Resume Coach AI | Resume analysis, voice interviews and personalised AI feedback |
-| Just Fruits | Flutter-based fruit ordering application |
-| Annotation Analytics | Image annotation tools and performance optimization |
-| FinVolo | Personal finance tracking and spending insights |
+| B2B Lead Generation Engine | Automated company discovery, decision-maker identification and lead enrichment |
+| HubSpot Lead Routing | CRM automation, segmentation, lead assignment and meeting scheduling |
+| AI Enrichment Workflows | Intelligent company research, structured data extraction and validation |
+| Resume Coach AI | AI-powered resume analysis, voice interviews and personalised feedback |
+| Just Fruits | Flutter-based fruit ordering application with backend integration |
+| Annotation Analytics | Image annotation tools with optimized rendering performance |
+| FinVolo | Personal finance management, transaction tracking and spending insights |
 
-Explore project demonstrations and case studies in my [Portfolio](https://aravinth-dev.netlify.app/#work).
+[Explore my projects and case studies](https://aravinth-dev.netlify.app/#work)
 
-## Recognition
+## Professional Highlights
 
-- IndeHub 2025 — Resume Coach AI semi-final winner
-- Google × Kaggle — 5-Day AI Agents Intensive
+- Shipped 5+ production iOS applications.
+- Integrated 20+ REST API endpoints.
+- Improved image rendering performance by 30% in Annotation Analytics.
+- Resume Coach AI — IndeHub 2025 semi-final winner.
+- Built live AI and GTM automation workflows for business operations.
+
+## Recognition & Learning
+
+- Build with Codex — GeeksforGeeks & OpenAI
+- Google × Kaggle — AI Agents Intensive
 - HubSpot — CMS for Developers II
 - Meta — Create the UI with SwiftUI
-- Build with Codex — Certificate of Completion
+- Google — Prompting Essentials
 
-## Currently Learning
+## Currently Exploring
 
 - Python and Playwright for browser automation
-- NestJS and backend architecture
+- NestJS and modular backend architecture
 - Applied AI engineering
 - System design and cloud deployment
 
 ## Connect
 
-- [Portfolio](https://aravinth-dev.netlify.app/)
-- [LinkedIn](https://www.linkedin.com/in/aravinth-ravichandran-dev/)
+- Portfolio: https://aravinth-dev.netlify.app/
+- LinkedIn: https://www.linkedin.com/in/aravinth-ravichandran-dev/
+
+Chennai, India
