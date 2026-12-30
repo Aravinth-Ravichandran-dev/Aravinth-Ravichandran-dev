@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Aravinth
 
-## 🚀 AI Automation Engineer | iOS Developer | Backend Developer
+## 🚀 AI Automation Engineer | Software Developer |
 
 I build mobile applications, backend APIs, and AI-powered automation systems.
 
